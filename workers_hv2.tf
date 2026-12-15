@@ -81,6 +81,11 @@ resource "libvirt_domain" "domain-debian-worker_hv2" {
     macvtap = "enx00e04c6806c5"
   }
 
+  # Lets IPv6 neighbour discovery through macvtap, see the file for why
+  xml {
+    xslt = file("${path.module}/configs/trust_guest_rx_filters.xsl")
+  }
+
   cpu {
     mode = "host-passthrough"
   }

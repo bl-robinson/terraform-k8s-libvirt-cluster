@@ -80,6 +80,11 @@ provider "libvirt" {
 #   network_interface {
 #     macvtap = "enp2s0"
 #   }
+#
+#   # Lets IPv6 neighbour discovery through macvtap, see the file for why
+#   xml {
+#     xslt = file("${path.module}/configs/trust_guest_rx_filters.xsl")
+#   }
 
 #   cpu {
 #     mode = "host-passthrough"
