@@ -12,7 +12,7 @@ provider "libvirt" {
 }
 
 locals {
-  debian_image_source = "https://cloud.debian.org/images/cloud/bookworm/latest/debian-12-genericcloud-amd64.qcow2"
+  debian_image_source = "https://cloud.debian.org/images/cloud/trixie/latest/debian-13-genericcloud-amd64.qcow2"
   total_worker_count  = 4
 }
 

@@ -1,7 +1,7 @@
 resource "libvirt_volume" "control_plane" {
   name           = "control_plane"
   base_volume_id = libvirt_volume.root_cloudinit_hv1.id
-  size           = 10737418240
+  size           = 21474836480 # 20G (was 10G — control plane ran out of space)
 }
 
 data "template_file" "user_data_control" {
